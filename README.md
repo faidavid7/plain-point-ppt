@@ -64,4 +64,4 @@ finish("progress_20260115.pptx")   # 存 .pptx、轉 .pdf、寫 .built.md5
 
 ## 授權
 
-Licensed under the Apache License 2.0。詳見 [LICENSE](LICENSE)。
+Licensed under the MIT + NO CLAUDE License (MITNC-1.0)。詳見 [LICENSE](LICENSE)。
